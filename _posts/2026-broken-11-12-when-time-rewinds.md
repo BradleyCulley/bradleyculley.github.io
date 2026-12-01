@@ -11,7 +11,7 @@ Me as a kid
 <hr/>
 
 <p>
-I once read a poem by the poet Wesley McNair (who as an aside is from the small town that I'm from in Maine) about human flourishing in adulthood.
+I once read a poem by the poet Wesley McNair (who happens to be from the small town that I'm from in Maine) about human flourishing in adulthood.
 </p>
 
 <p>
