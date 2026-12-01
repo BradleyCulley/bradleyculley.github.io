@@ -33,7 +33,7 @@ For me, that backwards-ticking temporality often lives in proximity to the life 
 </p>
 <ul>
     <li>The Riemann hypothesis</li>
-    <li>Retroviral vector-based gene therapy</li>
+    <li>Retroviral vector-based gene therapy (For pretty much every human illness. Rewriting the source code of human biology.</li>
     <li>American re-industrialization</li>
     <li>Biohacking, trans-humanism, longevity, cryonics, and immortality</li>
     <li>Sub-nucleonic structure (what's inside a quark?)</li>
@@ -47,6 +47,12 @@ For me, that backwards-ticking temporality often lives in proximity to the life 
     <li>Quantum gravity</li>
     <li>Big Bang cosmology: nucleosynthesis, inflationary cosmology, cosmic anisotropy, and baryogenesis</li>
 </ul>
+
+<blockquote>
+I forgot what my life was like before quantum mechanics.
+I know I was playing in a sandbox and someone was trying to beat me up, but I don’t remember when that was.<br/><br/>
+-Professor Ramamurti Shankar (acsu.buffalo.edu/~jjmarzia/misc/shankar.pdf)
+</blockquote>
 
 <br/>
 <br/>
