@@ -8,12 +8,6 @@ Me as a kid
 </div>
 <br/>
 
-<blockquote>
-I forgot what my life was like before quantum mechanics.
-I know I was playing in a sandbox and someone was trying to beat me up, but I don’t remember when that was.<br/><br/>
--Professor Ramamurti Shankar (acsu.buffalo.edu/~jjmarzia/misc/shankar.pdf)
-</blockquote>
-
 <hr/>
 
 <p>
