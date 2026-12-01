@@ -22,12 +22,6 @@ They also give you respect, status, and good standing in society.
 
 <li>
 <p>
-Never have I ever had problems in my marriage, nor felt that "marriage is a lot of hard work", because I've never been married.
-</p>
-</li>
-
-<li>
-<p>
 Never have I ever felt that any off-the-shelf organized religion fully, elegantly, and perfectly captures the interiority of my personal religious beliefs, nor my opinions on ideal social organization.
 </p>
 </li>
