@@ -197,6 +197,8 @@ Below is a representation of Sujata giving the bowl of rice-milk to the Buddha, 
 TODO use the reference to Mackie here: https://alevelphilosophyandreligion.com/the-problem-of-evil/
 Use the stool reference here: https://www.karipatterson.com/the-shack/
 
+TODO: Talk about the description I once read from the medical professional about person vomiting essentially their entire blood volume out and more dying essentially immediately and the effect that it had on the medical professional about the fragility of life and just the narrative the way we think about life versus reality. Talk about how first responders run into situations like this all the time and it takes a major toll on them.
+
 <hr/>
 
 Sources:<br/>
