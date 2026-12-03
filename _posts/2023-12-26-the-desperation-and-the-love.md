@@ -2,10 +2,10 @@
 
 <div align="center">
   <img  style="width: 75%;" src="https://bradleyculley.github.io/images/zombie-response-team.jpg" />
-    <div align="center">
-        Me in the 1990s
-    </div>
 </div>
+
+<br/>
+<br/>
 
 <p>Last year, I was at the ticket counter of the Stockholm Arlanda Airport in Sweden.
 At one point, a man stepped up to speak with the ticket agent at a nearby counter.</p>
