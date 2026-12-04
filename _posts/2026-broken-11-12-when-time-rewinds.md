@@ -25,7 +25,7 @@ To me, it's not necessarily that the time in youth was bad, just that it had a d
 Think of the wall clock in high school, counting the minutes until the end of the class.
 Part of the difference is we have more freedom in adulthood: we can choose our job and such.
 But there's also an aspect of finding and pursuing a passion, which can even start in childhood.
-Perhaps we should consider a person an adult, in the sense of affording them the positive status that comes with adulthood, when they've found a prosocial passion in life.
+Perhaps we should consider a person an adult, in the sense of affording them the privileges that comes with adulthood, when they've found a prosocial passion in life.
 </p>
 
 <p>
@@ -47,12 +47,6 @@ For me, that backwards-ticking temporality often lives in proximity to the life 
     <li>Quantum gravity</li>
     <li>Big Bang cosmology: nucleosynthesis, inflationary cosmology, cosmic anisotropy, and baryogenesis</li>
 </ul>
-
-<blockquote>
-I forgot what my life was like before quantum mechanics.
-I know I was playing in a sandbox and someone was trying to beat me up, but I don’t remember when that was.<br/><br/>
--Professor Ramamurti Shankar (acsu.buffalo.edu/~jjmarzia/misc/shankar.pdf)
-</blockquote>
 
 <br/>
 <br/>
