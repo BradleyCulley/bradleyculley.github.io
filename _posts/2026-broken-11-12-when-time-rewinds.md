@@ -35,17 +35,17 @@ For me, that backwards-ticking temporality often lives in the life of the mind, 
 <ul>
     <li>The Riemann hypothesis</li>
     <li>Retroviral vector-based gene therapy for every human illness</li>
-    <li>Artistic expression and general and writing in particular</li>
+    <li>Artistic expression in general and writing in particular</li>
     <li>Obituaries, erasure, narrative, and being forgotten in three generations</li>
     <li>American re-industrialization</li>
-    <li>Condensed plain-language complete-certainty answers to all the important theological questions. Especially and in particular, the answer to the question of theodicy: why does God permit the existence of evil?</li>
+    <li>Condensed plain-language complete-certainty answers to all the important theological questions—especially the answer to the question of theodicy: why does God permit the existence of evil?</li>
     <li>Health and fitness, medicine, trans-humanism, longevity, cryonics, and immortality</li>
     <li>Sub-nucleonic structure (what's inside a quark?)</li>
-    <li>Optimal socio-political-economic structuring (Norway?)</li>
+    <li>Optimal socio-political-economic structuring (Denmark?)</li>
     <li>Poetry, literature, and language learning</li>
     <li>Quantum electrodynamics, and more fascinatingly, quantum chromodynamics</li>
     <li>NP-completeness</li>
-    <li>Gödel incompleteness</li>
+    <li>Gödel's incompleteness</li>
     <li>What Dr. Paul Farmer called "structural violence" (deciding between food and medicine, for example), the preconditions of war, and unequal access to health care</li>
     <li>Quantum gravity</li>
     <li>Meaning-making and teleology (why do anything?)</li>
@@ -59,7 +59,7 @@ For me, that backwards-ticking temporality often lives in the life of the mind, 
 There are many types and kinds of vocations, but the core of the experience is always the same: the soul is awakened by it, transformed or exalted, so that instead of dreams and presentiments from within a summons comes from without. A portion of reality presents itself and makes a claim.
 <br/>
 <br/>
--Herman Hesse, <i>The Glass Bead Game</i> (liberalarts.online/liberalarts-vocation/)
+-Hermann Hesse, <i>The Glass Bead Game</i> (liberalarts.online/liberalarts-vocation)
 </blockquote>
 
 <br/>
