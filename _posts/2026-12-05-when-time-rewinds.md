@@ -44,7 +44,8 @@ For me, that backwards-ticking temporality often lives in the life of the mind, 
     <li>Quantum electrodynamics, and, more fascinatingly, quantum chromodynamics</li>
     <li>NP-completeness</li>
     <li>Gödel's incompleteness</li>
-    <li>What Dr. Paul Farmer called "structural violence" (deciding between food and medicine, for example), the preconditions of war, and unequal access to health care</li>
+    <li>What Dr. Paul Farmer called "structural violence" (deciding between food and medicine, unequal access to health care, etc.)</li>
+    <li>The preconditions of war</li>
     <li>Quantum gravity</li>
     <li>Meaning-making and teleology (why do anything?)</li>
     <li>Tuberculosis vaccines</li>
