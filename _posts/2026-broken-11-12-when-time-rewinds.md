@@ -24,10 +24,8 @@ To me, it's not necessarily that the time in youth was bad. It was just differen
 <p>
 Think of watching the wall clock in high school, counting the minutes until the end of class.
 Part of the difference is we have more freedom in adulthood: we can choose our job and such.
-But there's also finding a passion, or even a mission, which can even start in childhood sometimes.
+But there's also finding a passion or a mission, which can start in childhood sometimes.
 </p>
-
-
 
 <p>
 For me, that backwards-ticking temporality often lives in the life of the mind, through things like these:
