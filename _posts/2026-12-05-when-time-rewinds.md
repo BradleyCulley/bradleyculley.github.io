@@ -1,9 +1,9 @@
 ## <div align="center">When Time Rewinds</div>
 
 <div align="center">
-  <img  style="width: 100%;" src="https://bradleyculley.github.io/images/Me-and-a-log-pile.jpg" />
+  <img  style="width: 100%;" alt="Me as a kid standing next to a log pile" src="https://bradleyculley.github.io/images/Me-and-a-log-pile.jpg" />
 </div>
-<div align="center">
+<div style="text-align: center;">
 Me as a kid
 </div>
 <br/>
