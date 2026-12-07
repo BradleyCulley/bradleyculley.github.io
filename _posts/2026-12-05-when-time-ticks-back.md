@@ -1,7 +1,12 @@
 ## <div align="center">When Time Ticks Back</div>
 
-<p>
-</p>
+<div align="center">
+  <img  style="width: 100%;" alt="Me as a kid standing on a roof" src="https://bradleyculley.github.io/images/Me_on_a_roof.jpg" />
+</div>
+<div style="text-align: center;">
+Me as a kid
+</div>
+<br/>
 
 <p>
 I once read a poem by the poet Wesley McNair about human flourishing in adulthood.
