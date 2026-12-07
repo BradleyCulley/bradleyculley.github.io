@@ -11,7 +11,7 @@ Me as a kid
 <hr/>
 
 <p>
-I once read a poem by the poet Wesley McNair about human flourishing in adulthood. Side note: Wesley McNair is from the same small town that I'm from in Maine, and was Poet Laureate of Maine for many years.
+I once read a poem by the poet Wesley McNair about human flourishing in adulthood. Side note: Wesley McNair is from the same small town that I'm from in Maine, and he was the Poet Laureate of Maine for many years.
 </p>
 
 <p>
@@ -36,12 +36,12 @@ For me, that backwards-ticking temporality often lives in the life of the mind, 
     <li>Artistic expression in general and writing in particular</li>
     <li>Obituaries, erasure, narrative, and being forgotten in three generations</li>
     <li>American re-industrialization</li>
-    <li>Condensed plain-language complete-certainty answers to all the important theological questions—especially the answer to the question of theodicy: why does God permit the existence of evil?</li>
-    <li>Health and fitness, medicine, trans-humanism, longevity, cryonics, and immortality</li>
+    <li>Condensed, plain-language, complete-certainty answers to all the important theological questions—especially the answer to the question of theodicy: why does God permit the existence of evil?</li>
+    <li>Health and fitness, medicine, transhumanism, longevity, cryonics, and immortality</li>
     <li>Sub-nucleonic structure (what's inside a quark?)</li>
     <li>Optimal socio-political-economic structuring (Denmark?)</li>
     <li>Poetry, literature, and language learning</li>
-    <li>Quantum electrodynamics, and more fascinatingly, quantum chromodynamics</li>
+    <li>Quantum electrodynamics, and, more fascinatingly, quantum chromodynamics</li>
     <li>NP-completeness</li>
     <li>Gödel's incompleteness</li>
     <li>What Dr. Paul Farmer called "structural violence" (deciding between food and medicine, for example), the preconditions of war, and unequal access to health care</li>
