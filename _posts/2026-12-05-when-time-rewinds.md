@@ -54,10 +54,10 @@ For me, that backwards-ticking temporality often lives in the life of the mind, 
 <br/>
 
 <blockquote>
-There are many types and kinds of vocations, but the core of the experience is always the same: the soul is awakened by it, transformed or exalted, so that instead of dreams and presentiments from within[,] a summons comes from without. A portion of reality presents itself and makes a claim.
+There are many types and kinds of vocation, but the core of the experience is always the same: the soul is awakened by it, transformed or exalted, so that instead of dreams and presentiments from within[,] a summons comes from without. A portion of reality presents itself and makes a claim.
 <br/>
 <br/>
--Hermann Hesse, <i>The Glass Bead Game</i> (liberalarts.online/liberalarts-vocation)
+-from <i>The Glass Bead Game</i>, by Hermann Hesse
 </blockquote>
 
 <br/>
