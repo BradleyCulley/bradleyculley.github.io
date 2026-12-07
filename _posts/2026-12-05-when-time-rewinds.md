@@ -1,4 +1,4 @@
-## <div align="center">When Time Rewinds</div>
+## <div align="center">When Time Ticks Back</div>
 
 <div align="center">
   <img  style="width: 100%;" alt="Me as a kid standing next to a log pile" src="https://bradleyculley.github.io/images/Me-and-a-log-pile.jpg" />
