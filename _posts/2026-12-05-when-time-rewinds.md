@@ -17,7 +17,7 @@ I once read a poem by the poet Wesley McNair about human flourishing in adulthoo
 <p>
 In the poem, McNair uses the visual metaphor of a wristwatch. 
 He talks about being an adult looking at his watch and, metaphorically, seeing the hands run backward.
-The idea is that he's getting back the time "sat through" in his youth.
+The idea is that he's getting back the time he "sat through" in his youth.
 To me, it's not necessarily that the time in youth was bad. It was just different.
 </p>
 
