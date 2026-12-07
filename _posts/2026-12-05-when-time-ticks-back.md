@@ -1,7 +1,7 @@
 ## <div align="center">When Time Ticks Back</div>
 
 <div align="center">
-  <img  style="width: 100%;" alt="Me as a kid standing on a roof" src="https://bradleyculley.github.io/images/Me_on_a_roof.jpg" />
+  <img  style="width: 70%;" alt="Me as a kid standing on a roof" src="https://bradleyculley.github.io/images/Me_on_a_roof.jpg" />
 </div>
 <div style="text-align: center;">
 Me as a kid
