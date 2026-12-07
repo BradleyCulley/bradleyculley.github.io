@@ -1,24 +1,18 @@
 ## <div align="center">When Time Ticks Back</div>
 
-<div align="center">
-  <img  style="width: 100%;" alt="Me as a kid standing next to a log pile" src="https://bradleyculley.github.io/images/Me-and-a-log-pile.jpg" />
-</div>
-<div style="text-align: center;">
-Me as a kid
-</div>
-<br/>
-
-<hr/>
-
 <p>
-I once read a poem by the poet Wesley McNair about human flourishing in adulthood.
 </p>
 
 <p>
+I once read a poem by the poet Wesley McNair about human flourishing in adulthood.
 In the poem, McNair uses the visual metaphor of a wristwatch. 
 He talks about being an adult looking at his watch and, metaphorically, seeing the hands run backward.
+</p>
+
+<p>
 The idea is that he's getting back the time he "sat through" in his youth.
-To me, it's not necessarily that the time in youth was bad. It was just different.
+To me, it's not necessarily that the time in youth was bad. 
+It was just different.
 </p>
 
 <p>
