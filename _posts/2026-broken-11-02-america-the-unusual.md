@@ -13,6 +13,7 @@ If you're more oriented toward reasonableness, comfort, collectivisism, and safe
 <p>
 Of course these are sweeping generalizations, so they're not always true.
 For example, Sweden is actually quite individualistic (researchgate.net/publication/356564962_Sweden_according_to_Hofstede's_Cultural_Dimensions), and yet ranks #2 in the world in the Global Innovation Index (wipo.int/gii-ranking/en/sweden).
+TODO: cite Hank Green about all dichotomies are false dichotomies: https://www.youtube.com/watch?v=wZX5Rk809os.
 </p>
 
 <p>
