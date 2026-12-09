@@ -11,11 +11,8 @@ If you're more oriented toward reasonableness, comfort, collectivisism, and safe
 </p>
 
 <p>
-TODO: fix up
-Note that these are sweeping generalizations, and so 
-Sweden is actually quite individualistic I've heard, and Sweden ranks #2 in the world in the Global Innovation Index: (wipo.int/gii-ranking/en/sweden).
-So it's a bit of a false dichotomy with Sweden, and maybe the Nordics overall. 
-They don't fit easily into this framework.
+Of course these are sweeping generalizations, so they're not always true.
+For example, Sweden is actually quite individualistic (researchgate.net/publication/356564962_Sweden_according_to_Hofstede's_Cultural_Dimensions), and yet ranks #2 in the world in the Global Innovation Index (wipo.int/gii-ranking/en/sweden).
 </p>
 
 <p>
