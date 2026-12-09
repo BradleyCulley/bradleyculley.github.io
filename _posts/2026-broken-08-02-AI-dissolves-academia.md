@@ -37,7 +37,7 @@ Places like Harvard used the same textbooks as state schools and you really lear
 
 In fact Reed college in Oregon which is a small labor arts college that has an aside is where Steve Jobs went before he dropped out of college, has the highest admission rate to ivy League graduate schools. Swarthmore college, another liberal arts School, is notorious for being an extremely academically rigorous college. Great inflation on Harvard has gotten so bad that the average grade is b+. Add a link to a graph of the great inflation. When my sister was at heartbreak students undergraduate students had to take at least one quantitative type class like a math class. One of the options so I can't remember if it's the one she ended up taking was called counting people.
 
-
+Add to the AI dissolves academia say that the aristocracy has mostly dissolved due to globalization and tech and the vast increase in the number of people with bachelor's degrees as well as regression to the mean in terms of capability of the people with the degrees because everyone has one now
 
 <br/>
 Sources:<br/>

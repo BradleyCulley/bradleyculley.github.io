@@ -32,7 +32,7 @@ For me, that backwards-ticking temporality often lives in the life of the mind, 
 <ul>
     <li>The Riemann hypothesis</li>
     <li>Retroviral vector-based gene therapy for every human illness</li>
-    <li>Artistic expression in general and writing in particular</li>
+    <li>Artistic expression in general, and writing in particular</li>
     <li>Obituaries, erasure, narrative, and being forgotten in three generations</li>
     <li>American re-industrialization</li>
     <li>Condensed, plain-language, complete-certainty answers to all the important theological questions—especially the answer to the question of theodicy: why does God permit the existence of evil?</li>
