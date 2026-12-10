@@ -39,6 +39,10 @@ In fact Reed college in Oregon which is a small labor arts college that has an a
 
 Add to the AI dissolves academia say that the aristocracy has mostly dissolved due to globalization and tech and the vast increase in the number of people with bachelor's degrees as well as regression to the mean in terms of capability of the people with the degrees because everyone has one now
 
+Add to the AI dissolves academia essay the fact that that guy found the deepest desire of people is to feel important
+
+It's finding all these errors in academic papers. Basically the whole thing was people are getting paid to generate these things and then no one even cared enough about these "results" to even check them to see if they're right. It was a little country club all along.
+
 <br/>
 Sources:<br/>
 ¹: <a target="_blank" href="https://commons.wikimedia.org/wiki/File:Bruce_Lee_in_Enter_the_Dragon_(1973).jpg#/media/File:Bruce_Lee_in_Enter_the_Dragon_(1973).jpg">https://commons.wikimedia.org/wiki/File:Bruce_Lee_in_Enter_the_Dragon_(1973).jpg#/media/File:Bruce_Lee_in_Enter_the_Dragon_(1973).jpg</a><br/>
