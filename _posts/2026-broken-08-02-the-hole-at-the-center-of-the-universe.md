@@ -104,13 +104,16 @@
 </p>
 
 <p>
-    In other wods, sometimes the angel wins the wrestling match.
-
-    Police officers who sees despicable human behavior regularly: murders, domestic violence, child abuse.
-    The firefighter, EMT, or police officer who regularly finds older people deceased and partially decomposed on their sofas, disturbing in the gristly physicality of the corpse, and perhaps moreso that that person had nobody left in the world.
-
+    Think of the police officer who sees absolutely despicable human behavior day in and day out: the aftermath of murders, domestic violence, child abuse.
+    Think of the firefighter, EMT, or police officer who finds elderly people deceased and partially decomposed on their sofas; disturbing in the grisly physicality of the corpse, but perhaps moreso in that the person went days undiscovered because they had nobody left in the world.
+    Sometimes the angel wins the wrestling match.
     Psychologists call this phenomenon "moral injury".<sup>14</sup>
     And that's the hole at the center of the universe.
+</p>
+
+<p>
+    I should say that we all experience grief, even when it's less extreme than those examples.
+    TODO: talk about the Grief Institute and the idea of everyone grieving at the same level.
 </p>
 
 <p>
@@ -206,9 +209,16 @@ TODO use the stool reference here: https://www.karipatterson.com/the-shack/
 TODO: Talk about the description 
 
 TODO:
-I think the three legs of the stool of the Odyssey or in a sense a description of the emotion of love. In particular the emotion of experiencing love from a parent or caregiver early in life. The parent feels omnipresent and omnipotent, and can seem Omni benevolent, because you don't know them that well yet
+https://youtube.com/watch?v=wZX5Rk809os ->
+If we look a bit deeper, though, the tree legs of the stool could be a description of the emotion of true love.
 
-One can speculate that this is perhaps why religions use terms for God like the holy Father as is the case in Christianity, or to do find out what they call the Virgin Mary
+To feel that you are loved fully and unconditionally (omnibenevolence), always and forever (omnipresence), and by a being that can solve anything (omnipotent).
+
+What does that remind you of? To me, it sounds like a child experiencing the love of a parent, early in life.
+
+The parent feels always present (they keep you nearby for safety reasons), all-powerful (they know everything and can fix anything), and (ideally) perfectly good (or at least perfectly good towards you).
+
+This might be why religions use terms for God like The Holy Father.
 <hr/>
 
 Sources:<br/>
@@ -231,8 +241,6 @@ Sources:<br/>
 <sup>17</sup>: By Prince Roy - Flick [1], CC BY 2.0, https://commons.wikimedia.org/w/index.php?curid=72314909 <br/>
 
 -----
-
-    I once read an account by a medical professional of a person, who, right there in the hospital, vomited up a large volume of blood, and then died.
 
 <p>
     My favorite video artist created a great short film that explores the same ideas as mentality-and-materiality.

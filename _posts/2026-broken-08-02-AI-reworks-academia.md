@@ -44,9 +44,10 @@ Add to the AI dissolves academia essay the fact that that guy found the deepest 
 
 It's finding all these errors in academic papers. Basically the whole thing was people are getting paid to generate these things and then no one even cared enough about these "results" to even <i>use</i> them, let alone check to see if they're right. It was a little country club all along.
 
+I couldn't be happier about this aristocracy dissolving in favor of doing what academia claimed it was all about all along: curing diseases, creating economic abundance, understanding laws of the universe, exploring the stars, and so on. 
+
 <br/>
 Sources:<br/>
 ¹: <a target="_blank" href="https://commons.wikimedia.org/wiki/File:Bruce_Lee_in_Enter_the_Dragon_(1973).jpg#/media/File:Bruce_Lee_in_Enter_the_Dragon_(1973).jpg">https://commons.wikimedia.org/wiki/File:Bruce_Lee_in_Enter_the_Dragon_(1973).jpg#/media/File:Bruce_Lee_in_Enter_the_Dragon_(1973).jpg</a><br/>
 ²: <a target="_blank" href="https://en.wikipedia.org/wiki/Carl_Sagan">en.wikipedia.org/wiki/Carl_Sagan</a><br/>
 ³: <a target="_blank" href="https://en.wikipedia.org/wiki/The_Demon-Haunted_World">en.wikipedia.org/wiki/The_Demon-Haunted_World</a><br/>
-
