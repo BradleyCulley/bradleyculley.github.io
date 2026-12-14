@@ -6,7 +6,9 @@
 
 <hr/>
 
-Talk about the idea I was discussing with Denis, of a sort of golden era gap between agrarian then industrial homogenization and internet-driven homogenization. 
+Talk about the idea I was discussing with Denis, of a sort of golden era gap between agrarian then industrial homogenization and internet-driven homogenization.
+
+https://www.theverge.com/2016/8/3/12325104/airbnb-aesthetic-global-minimalism-startup-gentrification
 
 <br/>
 Sources:<br/>

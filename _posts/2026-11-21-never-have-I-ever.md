@@ -34,6 +34,12 @@ Never have I ever been much interested in computer hardware—only the magic of 
 
 <li>
 <p>
+Never have I ever felt that dogs are "smarter than people". Nor have I ever felt that dogs have some sort of supernatural forensic discernment for a person's character or criminal tendencies.
+</p>
+</li>
+
+<li>
+<p>
 Never have I ever felt that the social sciences are sciences. 
 That's to say, in the sense that the social sciences don't entirely focus on making and then testing hypotheses using the scientific method.
 The Merriam-Webster Dictionary defines the scientific method as "principles and procedures for the systematic pursuit of knowledge involving the recognition and formulation of a problem, the collection of data through observation and experiment, and the formulation and testing of hypotheses" (merriam-webster.com/dictionary/scientific%20method).
