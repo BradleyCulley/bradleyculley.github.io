@@ -209,7 +209,7 @@ TODO use the stool reference here: https://www.karipatterson.com/the-shack/
 TODO: Talk about the description 
 
 TODO:
-https://youtube.com/watch?v=wZX5Rk809os ->
+https://youtube.com/watch?v=wZX5Rk809os -> "In general, I have become aware that all dichotomies are false dichotomies"
 If we look a bit deeper, though, the tree legs of the stool could be a description of the emotion of true love.
 
 To feel that you are loved fully and unconditionally (omnibenevolence), always and forever (omnipresence), and by a being that can solve anything (omnipotent).
