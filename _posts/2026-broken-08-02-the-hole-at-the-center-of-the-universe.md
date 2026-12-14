@@ -92,8 +92,8 @@
 
 <p>
     Buddhism doesn't want us to wrestle. It's more of a religion of letting go.
-    There's even a specific Buddhist virtue for letting go: upekkhā (Sanskrit: उपेक्षा), "the virtue of equanimity".<sup>5</sup>
-    Some consider it the most important virtue of them all: "in the Seven Factors of [Buddhist] Awakening (bojjhanga), it is the ultimate characteristic to develop".<sup>5</sup>
+    There's even a Buddhist virtue for letting go: upekkhā (Sanskrit: उपेक्षा), "the virtue of equanimity".<sup>5</sup>
+    Some consider it the most important virtue: "in the Seven Factors of [Buddhist] Awakening (bojjhanga), it is the ultimate characteristic to develop".<sup>5</sup>
 </p>
 
 <hr/>
@@ -104,8 +104,11 @@
 </p>
 
 <p>
-    Consider the soldier seeing their friend killed by an artillery blast.
-    Sometimes the angel wins the wrestling match.
+    In other wods, sometimes the angel wins the wrestling match.
+
+    Police officers who sees despicable human behavior regularly: murders, domestic violence, child abuse.
+    The firefighter, EMT, or police officer who regularly finds older people deceased and partially decomposed on their sofas, disturbing in the gristly physicality of the corpse, and perhaps moreso that that person had nobody left in the world.
+
     Psychologists call this phenomenon "moral injury".<sup>14</sup>
     And that's the hole at the center of the universe.
 </p>
@@ -149,7 +152,7 @@ Delighted, Sujata dressed in her finest decorations and placed the milk-rice in 
 
 <h4>The Influence on Siddhartha’s Path: Rejuvenation and the Middle Path</h4>
 
-It was this sacrifice that made Siddhartha change into an enlightened being and not just a seeker. He made several crucial turns by his reception and imbibition of the milk-rice:
+It was this sacrifice that made Siddhartha [The Buddha] change into an enlightened being and not just a seeker. He made several crucial turns by his reception and imbibition of the milk-rice:
 
 <ul>
     <li>Ending Extreme Penance: The formal conclusion of his six years of self-torture was the taking of food. It was a confession that the body had to be nourished to help the mind in search of wisdom.</li>
@@ -166,13 +169,17 @@ Below is a representation of Sujata giving the bowl of rice-milk to the Buddha, 
 
 <p>
     A lot of people think the Buddha became enlightened because he meditated a lot.
-    While the meditation set him up for it, it was actually the love of a woman that enlightened him.
+    That helped, but it was actually the love of a woman that really made it happen.
 </p>
 
 <hr/>
 
 <p>
     So God as love replaces the stool of theodicy.
+</p>
+
+<p>
+    But perhaps it was a false dichotomy all along. As 
     TODO add an image of the stool crossed out with a diagnonal line or a cross, and an arrow pointing to a heart to the left of the stool (i.e. love replaces the stool).
     It's also not hard to see the love in Rabbi Harold Kushner's quote about his son, from his story about writing <i>When Bad Things Happen to Good People</i>.
 </p>
@@ -195,10 +202,13 @@ Below is a representation of Sujata giving the bowl of rice-milk to the Buddha, 
 </p>
 
 TODO use the reference to Mackie here: https://alevelphilosophyandreligion.com/the-problem-of-evil/
-Use the stool reference here: https://www.karipatterson.com/the-shack/
+TODO use the stool reference here: https://www.karipatterson.com/the-shack/
+TODO: Talk about the description 
 
-TODO: Talk about the description I once read from the medical professional about person vomiting essentially their entire blood volume out and more dying essentially immediately and the effect that it had on the medical professional about the fragility of life and just the narrative the way we think about life versus reality. Talk about how first responders run into situations like this all the time and it takes a major toll on them.
+TODO:
+I think the three legs of the stool of the Odyssey or in a sense a description of the emotion of love. In particular the emotion of experiencing love from a parent or caregiver early in life. The parent feels omnipresent and omnipotent, and can seem Omni benevolent, because you don't know them that well yet
 
+One can speculate that this is perhaps why religions use terms for God like the holy Father as is the case in Christianity, or to do find out what they call the Virgin Mary
 <hr/>
 
 Sources:<br/>
@@ -222,11 +232,7 @@ Sources:<br/>
 
 -----
 
-backup pieces:
-
-Leo Charles Shaw saying now he's interested in everything.
-The idea of Dan Millman from with the peaceful warrior saying that you find the love in what you do.
-There is love to be found in even seemingly loveless topics like abstract mathematics and in fact paradoxically sometimes the most love in topics that initially seem loveless.
+    I once read an account by a medical professional of a person, who, right there in the hospital, vomited up a large volume of blood, and then died.
 
 <p>
     My favorite video artist created a great short film that explores the same ideas as mentality-and-materiality.

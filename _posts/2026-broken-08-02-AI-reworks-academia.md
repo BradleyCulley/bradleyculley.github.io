@@ -1,4 +1,4 @@
-## <div align="center">lost-in-a-pine-tree-in-Maine</div>
+## <div align="center">AI Reworks Academia</div>
 
 <div align="center">
   <img src="" /> https://artfoodhome.com/2022/12/23/christmas-eve-at-the-grave-1896-by-otto-hesselbom/
@@ -21,7 +21,9 @@ It does this in a few ways:
    When she was a student at Harvard, my sister was in a student group that did social service volunteer work. Shortly before graduation, the group met and each person said what they were going to do after graduation. Everyone other than my sister said they were going directly into investment banking.
 4. Education is a rapidly moving target. Universities are notoriously slow-moving. In fact, they tend to pride themselves on the stasis of their traditions and aesthetics: warlock-style graduation robes and medieval or British colonial-style architecture, for example.
    As my father used to say, Bohemia is timeless: 100 years ago and today it's turtlenecks and coffee shops and poetry readings. The aesthetic is timeless.
+
 ---
+
 Taking Harvard as a representative example, Harvard's power and status cannot be dissolved quickly enough in my opinion. And as Ray Kurtzweil says that the Singularity is Nearer, so to is that dissolution nearer, too.
 Terence Tao's admission is revealing, and paradigmatic of the whole system: it was never mostly about expanding human knowledge, whether for its own sake or for the benefit of humanity. Rather, it was about power and status.
 A power and status machine that consistently underpays and mistreats its lowest-earning workers, from cafeteria staff to graduate students. When my sister was an undergraduate at Harvard, she joined a protest against the mistreatment of some of its low-wage staff, for example.
@@ -31,17 +33,16 @@ A 68-billion-dollar hedge fund and real estate development corporation, powered 
 
 
 To add:
-
-Say it was never really about the knowledge
+It was never really about the knowledge-
 Places like Harvard used the same textbooks as state schools and you really learn the same stuff
 
-In fact Reed college in Oregon which is a small labor arts college that has an aside is where Steve Jobs went before he dropped out of college, has the highest admission rate to ivy League graduate schools. Swarthmore college, another liberal arts School, is notorious for being an extremely academically rigorous college. Great inflation on Harvard has gotten so bad that the average grade is b+. Add a link to a graph of the great inflation. When my sister was at heartbreak students undergraduate students had to take at least one quantitative type class like a math class. One of the options so I can't remember if it's the one she ended up taking was called counting people.
+In fact Reed college in Oregon which is a small liberal arts college, has the highest admission rate to ivy League graduate schools. Swarthmore college, another liberal arts School, is notorious for being an extremely academically rigorous college. Grade inflation at Harvard has gotten so bad that the average grade is a B+. Add a link to a graph of the grade inflation. When my sister was at Harvard, undergraduate students had to take at least one quantitative type class like a math class. One of the options was a class called "Counting People".
 
-Add to the AI dissolves academia say that the aristocracy has mostly dissolved due to globalization and tech and the vast increase in the number of people with bachelor's degrees as well as regression to the mean in terms of capability of the people with the degrees because everyone has one now
+The aristocracy has mostly dissolved due to globalization and tech and the vast increase in the number of people with bachelor's degrees as well as regression to the mean in terms of capability of the people with the degrees because everyone has one now
 
 Add to the AI dissolves academia essay the fact that that guy found the deepest desire of people is to feel important
 
-It's finding all these errors in academic papers. Basically the whole thing was people are getting paid to generate these things and then no one even cared enough about these "results" to even check them to see if they're right. It was a little country club all along.
+It's finding all these errors in academic papers. Basically the whole thing was people are getting paid to generate these things and then no one even cared enough about these "results" to even <i>use</i> them, let alone check to see if they're right. It was a little country club all along.
 
 <br/>
 Sources:<br/>
