@@ -33,4 +33,4 @@ The production of resources is the clear winner it's not so simple I'm sure the 
 
 Is a balance somewhere perhaps 70-30 or something like that or 65-35 of distribution and production, with production being more important. 
 
-
+Add to the AI fixes academia essay the point about academics being hypocrites, or maybe put it in the academia problem essay and site Sean Paul Sartre waving Maoist newspapers around and supporting Maoist from a comfortable salary job in a capitalist democratically elected the Democratic yes you know country and society well and as a wealthy white man as well chairman Mao was performing large-scale genocide on poor people and marginalized people who had no representative political power over in China and he was cheering it on because it sounded cool and it resonated with his tiny brained ideas
