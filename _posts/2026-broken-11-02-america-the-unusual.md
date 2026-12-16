@@ -33,5 +33,7 @@ a) I'm glad there exists at least one place like the United States
 b) but I don't want to live there
 </p>
 
-
 Add the space stations, moon landings, probes mass to orbit, excellent music like Stevie Wonder, Hollywood movies, some great literature, virtually all of the world's largest and most impactful companies, modern democracy, winning both world wars and the Cold war and the Korean war (saving the world from some crazy stuff many times over), and so on
+
+See if you can find the alleged 4chan post by a Russian person about the US and the abyss, etc. 
+Of course the US has also started various unncessary overseas conflicts.
