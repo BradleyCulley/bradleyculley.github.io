@@ -204,10 +204,16 @@ Below is a representation of Sujata giving the bowl of rice-milk to the Buddha, 
     With love, though, you can go out and create more of it in your life. <-closing sentence
 </p>
 
+<blockquote>
+Love is a warrior's sword; wherever it cuts, it gives life, not death.<br/>
+-from <i>Way of the Peaceful Warrior</i>, by Dan Milman -https://www.goodreads.com/quotes/134836-you-haven-t-yet-opened-your-heart-fully-to-life-to
+</blockquote>
+
 TODO use the reference to Mackie here: https://alevelphilosophyandreligion.com/the-problem-of-evil/
 TODO use the stool reference here: https://www.karipatterson.com/the-shack/
 TODO: Talk about the description 
 TODO: I personally think the only valid reason just stopped staring into the abyss is because you personally would rather do something else. To help someone else not to avoid Court decision from someone else etc.
+TODO: Put back quote about why bad things happen to good people, ties into the theme
 
 TODO:
 https://youtube.com/watch?v=wZX5Rk809os -> "In general, I have become aware that all dichotomies are false dichotomies"
@@ -220,6 +226,8 @@ What does that remind you of? To me, it sounds like a child experiencing the lov
 The parent feels always present (they keep you nearby for safety reasons), all-powerful (they know everything and can fix anything), and (ideally) perfectly good (or at least perfectly good towards you).
 
 This might be why religions use terms for God like The Holy Father.
+
+
 <hr/>
 
 Sources:<br/>
