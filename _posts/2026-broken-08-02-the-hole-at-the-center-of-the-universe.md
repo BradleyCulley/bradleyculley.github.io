@@ -213,7 +213,8 @@ TODO use the reference to Mackie here: https://alevelphilosophyandreligion.com/t
 TODO use the stool reference here: https://www.karipatterson.com/the-shack/
 TODO: Talk about the description 
 TODO: I personally think the only valid reason just stopped staring into the abyss is because you personally would rather do something else. To help someone else not to avoid Court decision from someone else etc.
-TODO: Put back quote about why bad things happen to good people, ties into the theme
+TODO: Put back quote about why bad things happen to good people, ties into the theme, and reference it later on
+TODO: While I like Christianity a lot, every Christian apologetic about the existence of God is fighting reality. Emptiness is the actual truth.
 
 TODO:
 https://youtube.com/watch?v=wZX5Rk809os -> "In general, I have become aware that all dichotomies are false dichotomies"
