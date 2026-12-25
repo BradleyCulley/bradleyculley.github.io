@@ -110,6 +110,8 @@ Kushner wrote the book <i>When Bad Things Happen to Good People</i> after his so
     Psychologists call this phenomenon "moral injury"<sup>14</sup>, and that's the hole at the center of the universe.
 </p>
 
+TODO: add back the screenshot of "if you look too closely, everything breaks your heart"
+
 <p>
     I should say that we all experience grief, even when it's less extreme than those examples.
     TODO: talk about the Grief Institute and the idea of everyone grieving at the same level.
@@ -188,14 +190,15 @@ Below is a diorama of Sujata giving the bowl of rice-milk to the Buddha<sup>17</
 </p>
 
 <p>
-    So with love you don't get all three legs of the stool, but we kind of already knew that wasn't real. 
-    What you do get is a sense that the world is at least sometimes a good place, or even a very good place, depending on whether or not love is present.
+    So with love you don't get three-legs-of-the-stool theodicy, but we already knew that wasn't real. 
+    What you get instead is a sense of the world as a good place, or even a very good place, sometimes, depending on whether love is present.
 </p>
 
 <p>
     A nice thing about love versus the stool is that love is within human control.
     With theodicy we're trying to figure out a latent immutable property of the universe that, even within theodicy's own intellectual framework, humans can't change.
-    With love, though, you can go out and create more of it in your life. <-closing sentence
+    With love, though, you can go out and create more of it in your life.  <-closing sentence
+    That's about as good as it gets.
 </p>
 
 <blockquote>
@@ -209,6 +212,10 @@ TODO: Talk about the description
 TODO: I personally think the only valid reason just stopped staring into the abyss is because you personally would rather do something else. To help someone else not to avoid Court decision from someone else etc.
 TODO: Put back quote about why bad things happen to good people, ties into the theme, and reference it later on
 TODO: While I like Christianity a lot, every Christian apologetic about the existence of God is fighting reality. Emptiness is the actual truth.
+or: If, for example, even one person in the entirety of human history had been senselessly murdered, we'd all kind of know that three-legs theodicy isn't real.
+TODO: Create a version of the diagram that shows the district finite system or whatever it was that the book author proposed and then create another that has all three legs crossed out and it has the heading "reality"
+TODO: create a version of the diagram that shows what Rabbi Kushner had to say
+TODO: create a version of the diagram that shows the legs crossed out and an arrow pointing to the Zen emptiness circle
 
 TODO:
 https://youtube.com/watch?v=wZX5Rk809os -> "In general, I have become aware that all dichotomies are false dichotomies"
