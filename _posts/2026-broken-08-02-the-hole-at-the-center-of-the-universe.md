@@ -88,6 +88,7 @@ Kushner wrote the book <i>When Bad Things Happen to Good People</i> after his so
         <img style="height: 300px;" src="order-screenshot-Buddhism-Plain-and-Simple.png" />
         <div style="font-size: 12px; font-style: italic;">Receipt from ordering the book on Amazon</div>
     </div>
+    TODO: get the quote from the book using this link and my library card: https://www.overdrive.com/media/621704/buddhism-plain-and-simple#:~:text=eBook%20%2D%20Buddhism%20Plain%20and%20Simple%20by,Right%20Now%2C%20Every%20Day.%20By%20Steve%20Hagen.
     TODO: just have this section close with the blockquote from the book, rather than my below description of that part of the book
 
     In the book, Hagen describes a close friend of his, who was relatively young and apparently healthy, walking over to a set of stairs, sitting down, and suddenly dying.
