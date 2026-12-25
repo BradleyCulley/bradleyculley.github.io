@@ -106,17 +106,27 @@ Kushner wrote the book <i>When Bad Things Happen to Good People</i> after his so
 
 <p>
     Think of the police officer who sees the worst of human behavior: murders, domestic violence, child abuse.
-    Sometimes the angel wins the wrestling match.
+    Sometimes the angel wins the wrestling match, and you see a glimpse of emptiness, of śūnyatā.
     Psychologists call this phenomenon "moral injury"<sup>14</sup>, and that's the hole at the center of the universe.
 </p>
 
-TODO: add back the screenshot of "if you look too closely, everything breaks your heart"
+<hr/>
+
+TODO: add back here the screenshot of "if you look too closely, everything breaks your heart"
+
+<p>
+Not to be dramatic, but Buddhism is factually correct about śūnyatā.
+The actual truth is that three-legs-of-the-stool theodicy doesn't exist.
+I actually wish this fact was taught to children from a young age.
+It would, quite literally, save a lot of grief later on.
+</p>
 
 <p>
     I should say that we all experience grief, even when it's less extreme than those examples.
     TODO: talk about the Grief Institute and the idea of everyone grieving at the same level.
 </p>
 
+TODO: maybe remove the diff equations piece
 <p>
     Something that fascinates me about the materiality part of mentality-and-materiality is that there's this enormous, indifferent, inscrutablee latent intelligence in the physical universe.
     To give just one example, many processes in the physical world are described by these things called "partial differential equations".
@@ -133,8 +143,8 @@ TODO: add back the screenshot of "if you look too closely, everything breaks you
 <hr/>
 
 <p>
-    So what's the solution to the hole at the center of the universe?
-    My father used to say that "the Bible is a big book", meaning you can find a lot of different ideas in it.
+    But enough about the problem: what's the solution to the hole at the center of the universe?
+    My father used to say that "the Bible is a big book". He meant that you can find a lot of different ideas in it.
     Elsewhere in the Bible, in the Book of John, it's written that "God is love". --TODO add citation (both places say it) https://www.biblegateway.com/passage/?search=1%20John%204%3A8&version=ESV, https://www.biblegateway.com/passage/?search=1%20John%204%3A16&version=NIV --TODO: add citation.
 </p>
 
@@ -168,7 +178,7 @@ Below is a diorama of Sujata giving the bowl of rice-milk to the Buddha<sup>17</
 
 <p>
     A lot of people think the Buddha became enlightened because he meditated a lot.
-    The meditation helped, but it was actually the love of a woman that made it happen.
+    The meditation helped, but it was actually the love of a woman that enabled it.
 </p>
 
 <hr/>
