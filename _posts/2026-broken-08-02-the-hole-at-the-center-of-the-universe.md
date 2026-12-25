@@ -21,7 +21,10 @@
 
 <p>
     To paraphrase from the title of a book by Rabbi Harold Kushner, theodicy is about why bad things happen to good people.<sup>2</sup>
-    Kushner wrote the book, <i>When Bad Things Happen to Good People</i>, after his son Aaron died from a rare disease at age 14.<sup>9</sup>
+</p>
+
+<p>
+Kushner wrote the book <i>When Bad Things Happen to Good People</i> after his son Aaron died from a rare disease at age 14:<sup>9</sup>
 </p>
 
 <blockquote>
@@ -37,27 +40,25 @@
     Theodicy is said to have three pieces<sup>16</sup>:
 </p>
 <ol>
-    <li>"Omniscience". God is all-knowing.</li>
-    <li>"Omnipotence". God is all-powerful</li>
-    <li>"Omnibenevolence". God is all-good (perfectly good).</li>
+    <li>"Omniscience": God is all-knowing.</li>
+    <li>"Omnipotence": God is all-powerful</li>
+    <li>"Omnibenevolence": God is all-good (perfectly good).</li>
 </ol>
 
 <p>
-    Some people explain the three pieces of theodicy as being like the three legs of a stool:
+    Some people describe the pieces as being like three legs of a stool:
 </p>
 
 <div align="center">
     <img style="height: 300px;" src="https://bradleyculley.github.io/images/the-stool-of-theodicy.png" />
-    <div style="font-size: 12px; font-style: italic;">Theodicy visualized as a stool</div>
 </div>
 
 <hr/>
 
 <p>
     In Christianity and Judaism, there's a concept of "wrestling with angels".<sup>10</sup>
-    In the book of Genesis in the bible, Jacob meets and physically wrestles with an angel through an overnight period, eventually overcoming the angel.<sup>10</sup>
-    One interpretation is that the wrestling represents the psychology of a spiritual struggle.<sup>7</sup>
-    You keep wrestling until you get some answers:
+    In the book of Genesis in the bible, Jacob meets and physically wrestles with an angel all throughout a night, and eventually wins.<sup>10</sup>
+    One interpretation is that the wrestling represents a spiritual struggle<sup>7</sup>: you wrestle until you get an answer.
 </p>
 
 <blockquote>
@@ -65,29 +66,14 @@
 </blockquote>
 
 <p>
-    Some people also think it's meaningful that the struggle happened through the night: struggling through psychological darkness, so to speak.
-    Theodicy is a classic thing that people wrestle with: why do bad things happen to good people?
-</p>
-
-<hr/>
-
-<p>
-    In Buddhism, there's something super different: it's called "mentality-and-materiality" (nāmarūpa/नामरूप in Sanskrit).<sup>6</sup>
-    "Mentality" is the tendency of the mind to project its own mental states onto the world.<sup>3</sup>
-    "Materiality" is the idea that the physical world is indifferent to our thoughts, ideals, and narratives.<sup>3</sup>
+    Some people think it's important that the struggle happened through the night: a struggle through psychological darkness.
+    Almost all of us wrestle with theodicy: why do bad things happen to good people?
 </p>
 
 <p>
-    In 2008, I read the book "Buddhism Plain and Simple", by Steve Hagen.
-    <div align="center">
-        <img style="height: 300px;" src="order-screenshot-Buddhism-Plain-and-Simple.png" />
-        <div style="font-size: 12px; font-style: italic;">Receipt from ordering the book on Amazon</div>
-    </div>
-    In the book, Hagen describes a close friend of his, who was relatively young and apparently healthy, walking over to a set of stairs, sitting down, and suddenly dying.
-    Hagen said the friend he lost was a great person who is greatly missed.
-    He shared the story to say there isn't necessarily a reason it happened; it just happened. 
-    And that doesn't subtract from the grief of the loss.
-    --TODO citations from the book for this section
+    In Buddhism, there's something very different: it's called "mentality-and-materiality" (nāmarūpa/नामरूप in Sanskrit).<sup>6</sup>
+    "Mentality" is the idea that we project our mental states onto the world.<sup>3</sup>. We see the world through our own narratives.
+    "Materiality" is the idea that the physical world doesn't care about our thoughts and narratives.<sup>3</sup>
 </p>
 
 <p>
@@ -96,19 +82,31 @@
     Some consider it the most important virtue: "in the Seven Factors of [Buddhist] Awakening (bojjhanga), it is the ultimate characteristic to develop".<sup>5</sup>
 </p>
 
+<p>
+    In 2008, I read the book "Buddhism Plain and Simple", by Steve Hagen. A friend recommended it.
+    <div align="center">
+        <img style="height: 300px;" src="order-screenshot-Buddhism-Plain-and-Simple.png" />
+        <div style="font-size: 12px; font-style: italic;">Receipt from ordering the book on Amazon</div>
+    </div>
+    TODO: just have this section close with the blockquote from the book, rather than my below description of that part of the book
+
+    In the book, Hagen describes a close friend of his, who was relatively young and apparently healthy, walking over to a set of stairs, sitting down, and suddenly dying.
+    Hagen said the friend he lost was a great person who is greatly missed.
+    He shared the story to say there isn't necessarily a reason it happened; it just happened. 
+    And that doesn't subtract from the grief of the loss.
+</p>
+
 <hr/>
 
 <p>
-    As is often the case in my experience, Buddhism has a specific and evocative term to describe this whole feeling: the indifference and inscrutability of the physical world.
+    Buddhism has a specific and evocative term to describe this whole feeling: the indifference of the physical world.
     The term is "emptiness" (śūnyatā/शून्यता in Sanskrit).<sup>11</sup>
 </p>
 
 <p>
-    Think of the police officer who sees absolutely despicable human behavior day in and day out: the aftermath of murders, domestic violence, child abuse.
-    Think of the firefighter, EMT, or police officer who finds elderly people deceased and partially decomposed on their sofas; disturbing in the grisly physicality of the corpse, but perhaps moreso in that the person went days undiscovered because they had nobody left in the world.
+    Think of the police officer who sees the worst of human behavior: murders, domestic violence, child abuse.
     Sometimes the angel wins the wrestling match.
-    Psychologists call this phenomenon "moral injury".<sup>14</sup>
-    And that's the hole at the center of the universe.
+    Psychologists call this phenomenon "moral injury"<sup>14</sup>, and that's the hole at the center of the universe.
 </p>
 
 <p>
@@ -129,29 +127,24 @@
     Partial Differential Equations were a whole other echelon, that you usually wouldn't study unless you went to graduate school for mathematics.
 </p>
 
-<p>
-    I should say that I don't think either wrestling with angels or letting go is better, but rather that the contrast is interesting.
-</p>
-
 <hr/>
 
 <p>
-    What's the solution to the hole at the center of the universe?
-    My father used to say "the bible is a big book", meaning you can find a lot of different ideas in it.
-    Elsewhere in the bible, in the Book of John, it says that "God is love". --TODO add citation (both places say it) https://www.biblegateway.com/passage/?search=1%20John%204%3A8&version=ESV, https://www.biblegateway.com/passage/?search=1%20John%204%3A16&version=NIV --TODO: add citation.
-    In my interpretation, specifically love between people. 
+    So what's the solution to the hole at the center of the universe?
+    My father used to say that "the Bible is a big book", meaning you can find a lot of different ideas in it.
+    Elsewhere in the Bible, in the Book of John, it's written that "God is love". --TODO add citation (both places say it) https://www.biblegateway.com/passage/?search=1%20John%204%3A8&version=ESV, https://www.biblegateway.com/passage/?search=1%20John%204%3A16&version=NIV --TODO: add citation.
 </p>
 
 <p>
     A lot of people don't know the story of how the Buddha became enlightened.
     The story goes like this: a woman named Sujata wanted to make an offering to the guardian spirit of a banyan tree nearby.<sup>13</sup>
     The tree happened to be where the Buddha was sitting and trying to become enlightened.<sup>13</sup>
-    Among other things, he tried fasting.
-    Sujata (via a report from her maid, Punna) thought Buddha was the tree spirit, so she (Sujata) prepared an offering of rice milk in a bowl and gave it to the Buddha.<sup>13</sup>
+    Among other things, the Buddha tried fasting.
+    Sujata (via a report from her maid, Punna) thought Buddha was the guardian spirit of the tree, so she (Sujata) prepared an offering of rice milk in a bowl and gave it to the Buddha.<sup>13</sup>
 </p>
 
 <blockquote>
-Delighted, Sujata dressed in her finest decorations and placed the milk-rice in a golden vessel worth one lakh. She approached Siddhartha with deep respect, still believing him to be the deity of the tree. She presented the golden bowl, saying, "May your desire come to completion as it has mine".
+Delighted, Sujata dressed in her finest decorations and placed the milk-rice in a golden vessel worth one lakh. She approached Siddhartha [the Buddha's birth name was Siddhartha] with deep respect, still believing him to be the deity of the tree. She presented the golden bowl, saying, "May your desire come to completion as it has mine".
 
 <h4>The Influence on Siddhartha’s Path: Rejuvenation and the Middle Path</h4>
 
@@ -165,25 +158,25 @@ It was this sacrifice that made Siddhartha [The Buddha] change into an enlighten
 </ul>
 </blockquote>
 
-Below is a representation of Sujata giving the bowl of rice-milk to the Buddha, from a temple in Bhutan (near India)<sup>17</sup>. Note how the Buddha is emaciated from not eating.
+Below is a diorama of Sujata giving the bowl of rice-milk to the Buddha<sup>17</sup>. Note how the Buddha is emaciated from not eating.
 <div align="center">
     <img style="height: 300px;" src="Sujata_in_Bhutan_Temple.jpgg" />
 </div>
 
 <p>
     A lot of people think the Buddha became enlightened because he meditated a lot.
-    That helped, but it was actually the love of a woman that really made it happen.
+    The meditation helped, but it was actually the love of a woman that made it happen.
 </p>
 
 <hr/>
 
 <p>
     So God as love replaces the stool of theodicy.
+    TODO add an image of the stool crossed out with a diagnonal line or a cross, and an arrow pointing to a heart to the left of the stool (i.e. love replaces the stool).
 </p>
 
 <p>
     But perhaps it was a false dichotomy all along. As 
-    TODO add an image of the stool crossed out with a diagnonal line or a cross, and an arrow pointing to a heart to the left of the stool (i.e. love replaces the stool).
     It's also not hard to see the love in Rabbi Harold Kushner's quote about his son, from his story about writing <i>When Bad Things Happen to Good People</i>.
 </p>
 
