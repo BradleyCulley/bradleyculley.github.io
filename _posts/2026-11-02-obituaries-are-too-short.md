@@ -4,6 +4,8 @@
   <img src="https://bradleyculley.github.io/images/Nora-Culley.jpg" />
 </div>
 
+<br/>
+
 <p>
 As the saying goes, "history is written by the writers."
 </p>
