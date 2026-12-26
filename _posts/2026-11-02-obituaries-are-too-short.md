@@ -31,7 +31,7 @@ Each essay will be titled: <i>"Obituaries Are Too Short: [name of the deceased]"
 </p>
 
 <p>
-One of the first essays will be about my grandmother, Nora Culley.
+One of the first essays will be about my grandmother, Nora Culley (pictured above with me).
 She was a single mother who survived the Great Depression and raised two successful men, my father and his brother.
 </p>
 
